@@ -17,8 +17,8 @@ const { SocksProxyAgent } = require('socks-proxy-agent');
 const LIST_FILE = path.join(__dirname, 'listids.txt');
 
 const REALISTIC_NAMES = [
-    'Bence', 'David', 'Balazs', 'Gabor', 'Peter', 'Zoltan', 'Tamas', 'Adam', 'Laszlo', 'Attila',
-    'Krisztian', 'Mate', 'Daniel', 'Norbert', 'Roland', 'Richard', 'Patrik', 'Balint', 'Akos', 'Levente',
+    'PookieGoo', 'SnoogyDarling', 'BabyLips', 'WunnyBunny', 'HoneyBunch', 'BunkerPook', 'BumpFace', 'WookieDumpling', 'SnookieMush', 'WoogieBunch',
+    'MoopsieCute', 'SnookumCutie', 'PuchieKings', 'DookieFear', 'Rolando (evil)', 'Richard', 'Patrik', 'Balint', 'Akos', 'Levente',
     'Anna', 'Viktoria', 'Dora', 'Petra', 'Eszter', 'Zsofia', 'Laura', 'Fanni', 'Boglarka', 'Lili',
     'Kata', 'Nikolett', 'Vivien', 'Alexandra', 'Klaudia', 'Bianka', 'Noemi', 'Rebeka', 'Eniko', 'Csilla',
     'Shadow', 'Ghost', 'Phoenix', 'Hunter', 'Falcon', 'Raven', 'Viper', 'Spark', 'Blaze', 'Wolf',
@@ -27,11 +27,11 @@ const REALISTIC_NAMES = [
 ];
 
 const CHAT_PHRASES = [
-    "sziasztok :)", "hali mindenkinek", "szep napot mindenkinek!", "jo a zene nagyon",
-    "koszi az adast!", "udv a szobaban", "szia szia", "szep napot", "nagyon adja a radio",
-    "pacek a track", "jo pihenest mindenkinek", "helloka", "mizu erre?", "pacsi mindenkinek",
-    "hallgatom a hatterben :)", "szupi zene", "udv mindenkinek!", "jofejek vagytok",
-    ":)", ";)", "szep estet", "kellemes delutant", "szia", "szep zene :D"
+    "", "", "", "",
+    "", "", "", "", "",
+    "", "", "", "", "",
+    "", "", "", "",
+    "", "", "", "", "", ""
 ];
 
 class AccountPool {
@@ -130,7 +130,7 @@ class AccountPool {
      */
     async getSwarmPool(count, options = {}) {
         const {
-            nickPrefix = 'Szaby',
+            nickPrefix = 'Takito',
             proxies = [],
             tryLive = false,
             startIndex = 50 // Start deep in the pool to avoid common collisions
@@ -143,7 +143,7 @@ class AccountPool {
 
         for (let i = 0; i < count; i++) {
             let nick;
-            if (nickPrefix && nickPrefix !== 'Szaby' && nickPrefix !== 'realistic') {
+            if (nickPrefix && nickPrefix !== 'Takito' && nickPrefix !== 'realistic') {
                 nick = `${nickPrefix}_${i + 1}`;
             } else {
                 const base = REALISTIC_NAMES[i % REALISTIC_NAMES.length];
