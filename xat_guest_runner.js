@@ -22,14 +22,14 @@ function getArg(name, def) {
     return idx !== -1 && args[idx + 1] ? args[idx + 1] : def;
 }
 
-const TARGET_ROOM = getArg('room', 'TestRadio42');
-const NICKNAME = getArg('nick', 'Szaby');
+const TARGET_ROOM = getArg('room', 'juegoslan');
+const NICKNAME = getArg('nick', 'Geminis');
 const MESSAGE_TO_SEND = getArg('msg', '1');
 const GUEST_ID = getArg('id', '1557387427');
 const GUEST_K1 = getArg('k1', 'c3380342206b02e3fc00');
 const GUEST_K2 = getArg('k2', '1230803968');
 const STAY_SECONDS = parseInt(getArg('stay', '300'), 10);
-const AVATAR = getArg('avatar', null);
+const AVATAR = getArg('avatar', 93);
 const CHAT_INTERVAL = parseInt(getArg('chat-interval', '35'), 10);
 
 const LIST_IDS_PATH = path.join(__dirname, 'listids.txt');
@@ -46,21 +46,21 @@ if (fs.existsSync(LIST_IDS_PATH)) {
 
 const messagedUsers = new Set();
 const PM_GREETINGS = [
-    "Szia! Jo szorakozast a radional! :)",
-    "Szia! Kellemes delutant, jo pihenest!",
-    "Udv a szobaban, szuper a musor ma! :)",
-    "Szia szia! Jo zenehallgatast! :D",
-    "Pacsi! Kellemes napot neked!",
-    "Szia, orulok hogy itt vagy! :)"
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
 ];
 
 const PM_REPLIES = [
-    "koszi szepen! :)",
-    "kellemes delutant neked is!",
-    "nagyon adja a zene!",
-    "orulok, hogy tetszik! ;)",
-    ":)",
-    "koszonom szepen! :D"
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
 ];
 
 function normalizeProxy(proxyStr) {
@@ -319,11 +319,11 @@ const Module = {
 
                             if (CHAT_INTERVAL > 0) {
                                 const phrases = [
-                                    "sziasztok :)", "hali mindenkinek", "szep napot mindenkinek!", "jo a zene nagyon",
-                                    "koszi az adast!", "udv a szobaban", "szia szia", "szep napot", "nagyon adja a radio",
-                                    "pacek a track", "jo pihenest mindenkinek", "helloka", "mizu erre?", "pacsi mindenkinek",
-                                    "hallgatom a hatterben :)", "szupi zene", "udv mindenkinek!", "jofejek vagytok",
-                                    ":)", ";)", "szep estet", "kellemes delutant", "szia", "szep zene :D"
+                                    "", "", "", "",
+                                    "", "", "", "", "",
+                                    "", "", "", "", "",
+                                    "", "", "", "",
+                                    "", "", "", "", "", ""
                                 ];
                                 function scheduleChat() {
                                     const delay = Math.floor((CHAT_INTERVAL * 0.7 + Math.random() * CHAT_INTERVAL * 0.6) * 1000);
