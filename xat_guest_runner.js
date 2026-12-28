@@ -24,7 +24,7 @@ function getArg(name, def) {
 
 const TARGET_ROOM = getArg('room', 'juegoslan');
 const NICKNAME = getArg('nick', 'Geminis');
-const MESSAGE_TO_SEND = getArg('msg', '1');
+const MESSAGE_TO_SEND = getArg('msg', '');
 const GUEST_ID = getArg('id', '1557387427');
 const GUEST_K1 = getArg('k1', 'c3380342206b02e3fc00');
 const GUEST_K2 = getArg('k2', '1230803968');
