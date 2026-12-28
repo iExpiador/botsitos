@@ -130,7 +130,7 @@ class AccountPool {
      */
     async getSwarmPool(count, options = {}) {
         const {
-            nickPrefix = 'Takito',
+            nickPrefix = 'Szaby',
             proxies = [],
             tryLive = false,
             startIndex = 50 // Start deep in the pool to avoid common collisions
@@ -143,7 +143,7 @@ class AccountPool {
 
         for (let i = 0; i < count; i++) {
             let nick;
-            if (nickPrefix && nickPrefix !== 'Takito' && nickPrefix !== 'realistic') {
+            if (nickPrefix && nickPrefix !== 'Szaby' && nickPrefix !== 'realistic') {
                 nick = `${nickPrefix}_${i + 1}`;
             } else {
                 const base = REALISTIC_NAMES[i % REALISTIC_NAMES.length];
