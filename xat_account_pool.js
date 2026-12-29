@@ -17,8 +17,7 @@ const { SocksProxyAgent } = require('socks-proxy-agent');
 const LIST_FILE = path.join(__dirname, 'listids.txt');
 
 const REALISTIC_NAMES = [
-    'PookieGoo', 'SnoogyDarling', 'BabyLips', 'WunnyBunny', 'HoneyBunch', 'BunkerPook', 'BumpFace', 'WookieDumpling', 'SnookieMush', 'WoogieBunch',
-    'MoopsieCute', 'SnookumCutie', 'PuchieKings', 'DookieFear', 'Rolando (evil)', 'Richard', 'Patrik', 'Balint', 'Akos', 'Levente',
+    'MoopsieCute', 'SnookumCutie', 'PuchieKings', 'DookieFear', 'Rolando (evil)', 'MoopsieLinks', 'SnooglePie', 'BalintFace', 'AkosBump', 'LeventeDarling',
     'Anna', 'Viktoria', 'Dora', 'Petra', 'Eszter', 'Zsofia', 'Laura', 'Fanni', 'Boglarka', 'Lili',
     'Kata', 'Nikolett', 'Vivien', 'Alexandra', 'Klaudia', 'Bianka', 'Noemi', 'Rebeka', 'Eniko', 'Csilla',
     'Shadow', 'Ghost', 'Phoenix', 'Hunter', 'Falcon', 'Raven', 'Viper', 'Spark', 'Blaze', 'Wolf',
